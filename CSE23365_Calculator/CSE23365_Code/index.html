@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="mode-switch">
+            <button id="sciMode" class="mode-btn active">Scientific</button>
+            <button id="strMode" class="mode-btn">String Ops</button>
+        </div>
+
+       
+        <div id="scientificCalc" class="calculator">
+            <div class="display">
+                <div class="previous-operand" id="previousOperand"></div>
+                <div class="current-operand" id="currentOperand">0</div>
+            </div>
+            <div class="buttons">
+                
+                <button class="btn function" data-action="sin">sin</button>
+                <button class="btn function" data-action="cos">cos</button>
+                <button class="btn function" data-action="tan">tan</button>
+                <button class="btn function" data-action="log">log</button>
+                <button class="btn function" data-action="ln">ln</button>
+
+               
+                <button class="btn function" data-action="sqrt">√</button>
+                <button class="btn function" data-action="square">x²</button>
+                <button class="btn function" data-action="cube">x³</button>
+                <button class="btn function" data-action="power">xʸ</button>
+                <button class="btn function" data-action="factorial">n!</button>
+
+                
+                <button class="btn function" data-action="pi">π</button>
+                <button class="btn function" data-action="e">e</button>
+                <button class="btn function" data-action="abs">|x|</button>
+                <button class="btn function" data-action="exp">exp</button>
+                <button class="btn function" data-action="percent">%</button>
+
+                
+                <button class="btn clear" data-action="clear">AC</button>
+                <button class="btn clear" data-action="delete">DEL</button>
+                <button class="btn operator" data-action="openParen">(</button>
+                <button class="btn operator" data-action="closeParen">)</button>
+                <button class="btn operator" data-action="divide">÷</button>
+
+                
+                <button class="btn number" data-value="7">7</button>
+                <button class="btn number" data-value="8">8</button>
+                <button class="btn number" data-value="9">9</button>
+                <button class="btn operator" data-action="multiply">×</button>
+                <button class="btn function" data-action="inverse">1/x</button>
+
+                
+                <button class="btn number" data-value="4">4</button>
+                <button class="btn number" data-value="5">5</button>
+                <button class="btn number" data-value="6">6</button>
+                <button class="btn operator" data-action="subtract">−</button>
+                <button class="btn function" data-action="negate">±</button>
+
+                
+                <button class="btn number" data-value="1">1</button>
+                <button class="btn number" data-value="2">2</button>
+                <button class="btn number" data-value="3">3</button>
+                <button class="btn operator" data-action="add">+</button>
+                <button class="btn equals" data-action="equals" rowspan="2">=</button>
+
+                
+                <button class="btn number zero" data-value="0">0</button>
+                <button class="btn number" data-value=".">.</button>
+                <button class="btn function" data-action="ans">ANS</button>
+            </div>
+        </div>
+
+        
+        <div id="stringOps" class="calculator hidden">
+            <div class="display string-display">
+                <textarea id="stringInput" placeholder="Enter your string here..." rows="3"></textarea>
+                <div class="string-result" id="stringResult"></div>
+            </div>
+            <div class="string-buttons">
+                <button class="btn string-btn" data-action="uppercase">UPPERCASE</button>
+                <button class="btn string-btn" data-action="lowercase">lowercase</button>
+                <button class="btn string-btn" data-action="capitalize">Capitalize</button>
+                <button class="btn string-btn" data-action="reverse">Reverse</button>
+                <button class="btn string-btn" data-action="trim">Trim</button>
+                <button class="btn string-btn" data-action="removeSpaces">Remove Spaces</button>
+                <button class="btn string-btn" data-action="length">Length</button>
+                <button class="btn string-btn" data-action="wordCount">Word Count</button>
+                <button class="btn string-btn" data-action="charCount">Char Count</button>
+                <button class="btn string-btn" data-action="vowelCount">Vowel Count</button>
+                <button class="btn string-btn" data-action="consonantCount">Consonant Count</button>
+                <button class="btn string-btn" data-action="palindrome">Is Palindrome?</button>
+                <button class="btn string-btn" data-action="camelCase">camelCase</button>
+                <button class="btn string-btn" data-action="snakeCase">snake_case</button>
+                <button class="btn string-btn" data-action="slug">To Slug</button>
+                <button class="btn string-btn" data-action="clearStr">Clear</button>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Scientific Calculator with String Operations</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
